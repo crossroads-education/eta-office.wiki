@@ -1,0 +1,3 @@
+- `edit/profile` Editing personal profile
+- `edit/schedule/master` Editing the master schedule (includes individual person scheduling)
+- `edit/schedule/availability` Editing personal availability (not schedule)
