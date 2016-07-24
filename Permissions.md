@@ -1,3 +1,4 @@
+- `access/profile` Viewing personal profile
 - `access/schedule/availability` Viewing personal availability/schedule (no one else's)
 - `access/schedule/master` Viewing the master schedule
 - `edit/profile` Editing personal profile
