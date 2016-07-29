@@ -1,7 +1,11 @@
+- `access/log/front` Viewing the front desk log
+- `access/manager/employees` Viewing all employees, positions and discipline records
 - `access/module/office` General access
 - `access/profile` Viewing personal profile
 - `access/schedule/availability` Viewing personal availability/schedule (no one else's)
 - `access/schedule/master` Viewing the master schedule
+- `add/log/front` Adding to the front desk log
+- `edit/manager/employees` Editing employee positions and discipline records
 - `edit/profile` Editing personal profile
 - `edit/schedule/availability` Editing personal availability (not schedule)
 - `edit/schedule/master` Editing the master schedule (includes individual person scheduling)
