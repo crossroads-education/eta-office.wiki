@@ -7,6 +7,7 @@
 - `access/manager/hire` Viewing hiring portal (including applicants and notes)
 - `access/manager/logins` Viewing login data
 - `access/manager/positions` Viewing position editor (open for application)
+- `access/manager/reports` Viewing system/HR reports
 - `access/module/office` General access
 - `access/profile` Viewing personal profile
 - `access/schedule/availability` Viewing personal availability/schedule (no one else's)
@@ -20,6 +21,9 @@
 
 ## Delete
 - `delete/manager/logins` Deleting login data
+
+## Generate
+- `generate/manager/report` Generating reports (with `/manager/reports`)
 
 ## Edit
 - `edit/manager/center` Edit center hours of operation
